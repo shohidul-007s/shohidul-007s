@@ -3,14 +3,17 @@
 <!--
 **shohidul-007s/shohidul-007s** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+# Hi there, I'm Shohidul! 👋
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am a passionate Web Developer from Bangladesh, dedicated to crafting clean, minimalist, and luxurious digital experiences. I specialize in building modern front-end applications and robust e-commerce platforms.
+
+### 🛠️ Tech Stack & Skills
+- **Frontend:** React, Next.js, JavaScript (ES6+), HTML5, CSS3
+- **CMS & E-commerce:** WordPress, WooCommerce, Elementor Pro
+- **Deployment & Tools:** Vercel, Git, GitHub, npm
+
+### 🔭 Current Focus
+- Developing scalable on-demand platforms and premium e-commerce solutions.
+- Optimizing web performance and UI/UX flows.
+
+💬 Feel free to reach out if you want to collaborate on exciting web projects!
